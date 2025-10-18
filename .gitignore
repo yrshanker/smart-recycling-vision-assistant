@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Ultralytics / training artifacts
+runs/
+models/
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Local datasets (keep them out of Git)
+data/merged_coco/
+data/taco_official/
+data/raw/
+data/*.zip
+
+# Temp
+.DS_Store
+.taco_tmp/
+**/*.cache

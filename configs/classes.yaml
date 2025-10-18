@@ -1,0 +1,12 @@
+# Final merged taxonomy (edit later if you change classes)
+names:
+  - bottle
+  - can
+  - cup
+  - plastic_bag
+  - wrapper
+  - paper
+  - cardboard
+  - metal
+  - glass
+  - other_litter

@@ -1,0 +1,8 @@
+ultralytics==8.3.0
+torch>=2.3
+opencv-python
+pyyaml
+pillow<12
+tensorboard==2.18.0
+protobuf>=4.25.1,<7
+streamlit>=1.32,<1.50

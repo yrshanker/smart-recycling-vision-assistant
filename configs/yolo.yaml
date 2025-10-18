@@ -1,0 +1,16 @@
+# configs/yolo.yaml
+path: data/merged_coco
+train: images/train
+val: images/val
+test: images/test
+names:
+  - bottle
+  - can
+  - cup
+  - plastic_bag
+  - wrapper
+  - paper
+  - cardboard
+  - metal
+  - glass
+  - other_litter
